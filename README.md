@@ -1,3 +1,5 @@
+<a href="https://norulab.com/en/watch-faces/#atelier-15"><img src="https://norulab.com/assets/portfolio/norulab-studio.png" width="56" height="56" alt="Norulab"></a>
+
 # Atelier • Huawei Watch Fit and Band
 
 Three free watch faces by Norulab. The hour and minute use a 24-hour clock. The date shows the day first and the month second. A low-light outline clock is included in the versions marked AOD.
@@ -28,3 +30,7 @@ Use Python 3 with Pillow 12.3, Node 26 and [Huawei Watchface Editor](https://git
     python3 build.py 2 /path/to/huawei-watchface-editor
 
 Each run builds one design in all four profiles. The checks reopen the HWT, compare decoded images and layout, validate the archive, preview sizes, hashes, 1,440 different minutes per display mode and 366 calendar dates. See [release checks](validation.json) for the recorded sizes and digests. Source and original artwork are MIT licensed. The DejaVu fonts retain their [font license](licence-chiffres.txt).
+
+## More from Norulab
+
+[Explore the Atelier collection](https://norulab.com/en/watch-faces/#atelier-15) or [ask about a custom design for a Huawei watch or band](https://norulab.com/en/watch-faces/#watch-face-licensing).
