@@ -39,4 +39,6 @@ Each run builds one design in all four profiles. The checks reopen the HWT, comp
 
 **Free Garmin editions** · [Magnétique](https://norulab.com/garmin-watch-faces/magnetique/) · [Banquise](https://norulab.com/garmin-watch-faces/banquise/)
 
+[Find free and paid Garmin designs for your watch model](https://norulab.com/en/watch-faces/garmin-collection/#finder).
+
 **Wear OS 4+** · [Papier, a separate paid watch face](https://norulab.com/en/watch-faces/papier-wear-os/)
