@@ -4,6 +4,8 @@
 
 Three free watch faces by Norulab. The hour and minute use a 24-hour clock. The date shows the day first and the month second. A low-light outline clock is included in the versions marked AOD.
 
+[Choose a design and your Huawei model](https://norulab.com/en/watch-faces/#atelier-huawei) for a preview and the matching download. The selector is also available in [French](https://norulab.com/fr/cadrans/#atelier-huawei), [Spanish](https://norulab.com/es/esferas/#atelier-huawei) and [Catalan](https://norulab.com/ca/esferes/#atelier-huawei).
+
 [Download the HWT files](https://github.com/Norulab/Huawei-Atelier/releases/tag/v0.1.0)
 
 **Preview release.** These independent files are not Huawei Themes listings. The compatibility targets below are based on the display and HWT format. Physical transfer, firmware support and the always-on display still need testing on a watch. No custom animation.
