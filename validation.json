@@ -1,0 +1,218 @@
+{
+  "en-marge-watch-fit-0.1.0.hwt": {
+    "edition": "watch-fit",
+    "profil": "HWHD06",
+    "taille": [
+      280,
+      456
+    ],
+    "version_format": "2.7.1",
+    "images": 66,
+    "calques": 13,
+    "rendus_verifies": 12,
+    "minutes_actif": 1440,
+    "minutes_veille": 1440,
+    "dates_distinctes": 366,
+    "pixels_veille_max": 9830,
+    "octets": 254780,
+    "sha256": "6f720a3f8dac4615fa155486264e19f051e83425df58a4d003541070bdeff0ab"
+  },
+  "en-marge-watch-fit-2-0.1.0.hwt": {
+    "edition": "watch-fit-2",
+    "profil": "HWHD11",
+    "taille": [
+      336,
+      480
+    ],
+    "version_format": "2.1.1",
+    "images": 66,
+    "calques": 13,
+    "rendus_verifies": 12,
+    "minutes_actif": 1440,
+    "minutes_veille": 1440,
+    "dates_distinctes": 366,
+    "pixels_veille_max": 11206,
+    "octets": 283010,
+    "sha256": "1ef0d4faf1fdbe69d73fe714d6b7852980b0fb5ba73957ea8e62e8e914e754e2"
+  },
+  "en-marge-watch-fit-mini-band-0.1.0.hwt": {
+    "edition": "watch-fit-mini-band",
+    "profil": "HWHD07",
+    "taille": [
+      194,
+      368
+    ],
+    "version_format": "2.1.1",
+    "images": 45,
+    "calques": 8,
+    "rendus_verifies": 6,
+    "minutes_actif": 1440,
+    "minutes_veille": 0,
+    "dates_distinctes": 366,
+    "pixels_veille_max": 0,
+    "octets": 95444,
+    "sha256": "6ea0430819d91b0cc1431efddcfcf008c6af4b09c736408b78ee6169e43a4a64"
+  },
+  "en-marge-band-8-10-aod-0.1.0.hwt": {
+    "edition": "band-8-10-aod",
+    "profil": "HWHD07",
+    "taille": [
+      194,
+      368
+    ],
+    "version_format": "2.2.1",
+    "images": 66,
+    "calques": 13,
+    "rendus_verifies": 12,
+    "minutes_actif": 1440,
+    "minutes_veille": 1440,
+    "dates_distinctes": 366,
+    "pixels_veille_max": 6628,
+    "octets": 192864,
+    "sha256": "efd02abd56af2d50be9e714726cca3db41ba8e594de31d75addb55809f0972a5"
+  },
+  "magnetique-watch-fit-0.1.0.hwt": {
+    "edition": "watch-fit",
+    "profil": "HWHD06",
+    "taille": [
+      280,
+      456
+    ],
+    "version_format": "2.7.1",
+    "images": 66,
+    "calques": 13,
+    "rendus_verifies": 12,
+    "minutes_actif": 1440,
+    "minutes_veille": 1440,
+    "dates_distinctes": 366,
+    "pixels_veille_max": 4293,
+    "octets": 229938,
+    "sha256": "7d5942c2c1750b0e0682d163ba483766bf75e17f442696954c0baa1e5e566b55"
+  },
+  "magnetique-watch-fit-2-0.1.0.hwt": {
+    "edition": "watch-fit-2",
+    "profil": "HWHD11",
+    "taille": [
+      336,
+      480
+    ],
+    "version_format": "2.1.1",
+    "images": 66,
+    "calques": 13,
+    "rendus_verifies": 12,
+    "minutes_actif": 1440,
+    "minutes_veille": 1440,
+    "dates_distinctes": 366,
+    "pixels_veille_max": 4449,
+    "octets": 220166,
+    "sha256": "99c32a2661501fd0129e550e9f6cc6355effaa77a7aa31bcdacb969f0d038402"
+  },
+  "magnetique-watch-fit-mini-band-0.1.0.hwt": {
+    "edition": "watch-fit-mini-band",
+    "profil": "HWHD07",
+    "taille": [
+      194,
+      368
+    ],
+    "version_format": "2.1.1",
+    "images": 45,
+    "calques": 8,
+    "rendus_verifies": 6,
+    "minutes_actif": 1440,
+    "minutes_veille": 0,
+    "dates_distinctes": 366,
+    "pixels_veille_max": 0,
+    "octets": 138337,
+    "sha256": "f665aab0f3dc509e570fae724f85d05427cb8de438e6560229b12c5991f47379"
+  },
+  "magnetique-band-8-10-aod-0.1.0.hwt": {
+    "edition": "band-8-10-aod",
+    "profil": "HWHD07",
+    "taille": [
+      194,
+      368
+    ],
+    "version_format": "2.2.1",
+    "images": 66,
+    "calques": 13,
+    "rendus_verifies": 12,
+    "minutes_actif": 1440,
+    "minutes_veille": 1440,
+    "dates_distinctes": 366,
+    "pixels_veille_max": 3323,
+    "octets": 183807,
+    "sha256": "e4eeaadae7d66da2b435a98870ce0beb99e0a13bb6e83903a3dae06a9132d62c"
+  },
+  "banquise-watch-fit-0.1.0.hwt": {
+    "edition": "watch-fit",
+    "profil": "HWHD06",
+    "taille": [
+      280,
+      456
+    ],
+    "version_format": "2.7.1",
+    "images": 66,
+    "calques": 13,
+    "rendus_verifies": 12,
+    "minutes_actif": 1440,
+    "minutes_veille": 1440,
+    "dates_distinctes": 366,
+    "pixels_veille_max": 5405,
+    "octets": 235280,
+    "sha256": "a72293d1821b02ea735c859d79b4d5afab5c10f0229ea829e58fe39d26d9e1c9"
+  },
+  "banquise-watch-fit-2-0.1.0.hwt": {
+    "edition": "watch-fit-2",
+    "profil": "HWHD11",
+    "taille": [
+      336,
+      480
+    ],
+    "version_format": "2.1.1",
+    "images": 66,
+    "calques": 13,
+    "rendus_verifies": 12,
+    "minutes_actif": 1440,
+    "minutes_veille": 1440,
+    "dates_distinctes": 366,
+    "pixels_veille_max": 6240,
+    "octets": 258943,
+    "sha256": "b06d04b8928fab322ed23d6b1fb1434d06348e6ead187dbb07da966286275f57"
+  },
+  "banquise-watch-fit-mini-band-0.1.0.hwt": {
+    "edition": "watch-fit-mini-band",
+    "profil": "HWHD07",
+    "taille": [
+      194,
+      368
+    ],
+    "version_format": "2.1.1",
+    "images": 45,
+    "calques": 8,
+    "rendus_verifies": 6,
+    "minutes_actif": 1440,
+    "minutes_veille": 0,
+    "dates_distinctes": 366,
+    "pixels_veille_max": 0,
+    "octets": 109381,
+    "sha256": "f9fb0917b5be48f2eec2d9f934c60eeb00157b05047a5ab5990462baa04e4fbb"
+  },
+  "banquise-band-8-10-aod-0.1.0.hwt": {
+    "edition": "band-8-10-aod",
+    "profil": "HWHD07",
+    "taille": [
+      194,
+      368
+    ],
+    "version_format": "2.2.1",
+    "images": 66,
+    "calques": 13,
+    "rendus_verifies": 12,
+    "minutes_actif": 1440,
+    "minutes_veille": 1440,
+    "dates_distinctes": 366,
+    "pixels_veille_max": 3797,
+    "octets": 170759,
+    "sha256": "d586dfaec7f0ebc7637964552655644d7448194012117d9f9650f0811947732e"
+  }
+}
