@@ -2,6 +2,8 @@
 
 # Atelier • Huawei Watch Fit and Band
 
+[简体中文安装指南](README.zh-CN.md)
+
 Three free watch faces by Norulab. The hour and minute use a 24-hour clock. The date shows the day first and the month second. A low-light outline clock is included in the versions marked AOD.
 
 [Choose a design and your Huawei model](https://norulab.com/en/watch-faces/#atelier-huawei) for a preview and the matching download. The selector is also available in [French](https://norulab.com/fr/cadrans/#atelier-huawei), [Spanish](https://norulab.com/es/esferas/#atelier-huawei) and [Catalan](https://norulab.com/ca/esferes/#atelier-huawei).
