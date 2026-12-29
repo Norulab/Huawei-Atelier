@@ -23,6 +23,8 @@ Norulab 设计的三款免费表盘采用 24 小时制，日期按日、月顺�
 
 仅在 Android 设备已通过 Gadgetbridge 与兼容手表或手环配对时，使用该应用的安装器打开对应的 HWT 文件。传输前请核对预览图及作者名称 Norulab。若安装器拒绝该格式，请停止操作。请勿用于 WATCH FIT 3、4、5 或 WATCH GT 系列。
 
+若使用华为运动健康的相册表盘，可按型号选择 Crique Azur 图片和英文指南：[WATCH FIT 和 FIT 2](https://norulab.com/en/watch-faces/crique-azur/#huawei-fit-gallery) · [Band 6–11 和 WATCH FIT mini](https://norulab.com/en/watch-faces/crique-azur/#huawei-band-gallery) · [WATCH FIT 5 和 5 Pro](https://norulab.com/en/watch-faces/crique-azur/#huawei-fit5)。这些指南使用 PNG 图片，以上 HWT 文件的适用范围不变。
+
 [构建与校验说明（英文）](README.md#building-and-checking) · [查看 Atelier 系列](https://norulab.com/en/watch-faces/#atelier-15)
 
 ## Garmin 和 Wear OS 版本
