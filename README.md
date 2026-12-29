@@ -41,7 +41,7 @@ Each run builds one design in all four profiles. The checks reopen the HWT, comp
 
 [Explore the Atelier collection](https://norulab.com/en/watch-faces/#atelier-15) or [ask about a custom design for a Huawei watch or band](https://norulab.com/en/watch-faces/#watch-face-licensing).
 
-**Free Garmin editions** · [Magnétique](https://norulab.com/garmin-watch-faces/magnetique/) · [Banquise](https://norulab.com/garmin-watch-faces/banquise/)
+**Free Garmin editions** · [En marge](https://norulab.com/en/watch-faces/garmin-collection/en-marge/) · [Magnétique](https://norulab.com/garmin-watch-faces/magnetique/) · [Banquise](https://norulab.com/garmin-watch-faces/banquise/)
 
 [Compare ten paid Garmin designs and see prices for France and Spain](https://norulab.com/en/watch-faces/#atelier-garmin) · [Check compatibility by watch model](https://norulab.com/en/watch-faces/garmin-collection/#finder)
 
