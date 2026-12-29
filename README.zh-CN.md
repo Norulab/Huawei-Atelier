@@ -24,3 +24,9 @@ Norulab 设计的三款免费表盘采用 24 小时制，日期按日、月顺�
 仅在 Android 设备已通过 Gadgetbridge 与兼容手表或手环配对时，使用该应用的安装器打开对应的 HWT 文件。传输前请核对预览图及作者名称 Norulab。若安装器拒绝该格式，请停止操作。请勿用于 WATCH FIT 3、4、5 或 WATCH GT 系列。
 
 [构建与校验说明（英文）](README.md#building-and-checking) · [查看 Atelier 系列](https://norulab.com/en/watch-faces/#atelier-15)
+
+## Garmin 和 Wear OS 版本
+
+Garmin 免费表盘：[Magnétique](https://norulab.com/garmin-watch-faces/magnetique/) · [Banquise](https://norulab.com/garmin-watch-faces/banquise/)
+
+[查看十款 Garmin 付费表盘的价格](https://norulab.com/en/watch-faces/#atelier-garmin) · [按 Garmin 手表型号筛选](https://norulab.com/en/watch-faces/garmin-collection/#finder) · [Wear OS 版 Papier](https://norulab.com/en/watch-faces/papier-wear-os/)
