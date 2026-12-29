@@ -23,6 +23,8 @@ The first part of the filename selects the design. **En marge** pairs large seri
 
 On a supported Android device already paired using Gadgetbridge, open the matching HWT with its installer. Check the preview and Norulab author before transferring. If your installer rejects the format, stop there. These files are not for Watch Fit 3, 4 or 5 or for GT watches.
 
+For a photo background in Huawei Health, use the separate Crique Azur guide for [Watch Fit and Fit 2](https://norulab.com/en/watch-faces/crique-azur/#huawei-fit-gallery), [Band 6–11 and Watch Fit mini](https://norulab.com/en/watch-faces/crique-azur/#huawei-band-gallery), or [Watch Fit 5 and Fit 5 Pro](https://norulab.com/en/watch-faces/crique-azur/#huawei-fit5). These guides use a PNG in Gallery. The HWT files above remain limited to the models in the table.
+
 ![Each design on Watch Fit, Fit 2 and Band in active and ambient modes](preview.png)
 
 ## Building and checking
