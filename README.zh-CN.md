@@ -29,6 +29,6 @@ Norulab 设计的三款免费表盘采用 24 小时制，日期按日、月顺�
 
 ## Garmin 和 Wear OS 版本
 
-Garmin 免费表盘：[Magnétique](https://norulab.com/garmin-watch-faces/magnetique/) · [Banquise](https://norulab.com/garmin-watch-faces/banquise/)
+Garmin 免费表盘：[En marge](https://norulab.com/en/watch-faces/garmin-collection/en-marge/) · [Magnétique](https://norulab.com/garmin-watch-faces/magnetique/) · [Banquise](https://norulab.com/garmin-watch-faces/banquise/)
 
 [查看十款 Garmin 付费表盘的价格](https://norulab.com/en/watch-faces/#atelier-garmin) · [按 Garmin 手表型号筛选](https://norulab.com/en/watch-faces/garmin-collection/#finder) · [Wear OS 版 Papier](https://norulab.com/en/watch-faces/papier-wear-os/)
