@@ -1,0 +1,24 @@
+# Tres esferas gratuitas para Huawei Watch Fit y Band
+
+[English](README.md) · [简体中文](README.zh-CN.md) · [Français](README.fr.md) · [Español](README.es.md) · [Català](README.ca.md)
+
+Elige tu modelo y luego la esfera. Los archivos HWT son versiones preliminares independientes. La transferencia, la compatibilidad con el firmware y la pantalla siempre activa requieren pruebas en el reloj.
+
+Modelo | HWT | En marge | Magnétique | Banquise
+---|---|---|---|---
+Watch Fit · 280 × 456 | AOD | [HWT](https://github.com/Norulab/Huawei-Atelier/releases/download/v0.1.0/en-marge-watch-fit-0.1.0.hwt) | [HWT](https://github.com/Norulab/Huawei-Atelier/releases/download/v0.1.0/magnetique-watch-fit-0.1.0.hwt) | [HWT](https://github.com/Norulab/Huawei-Atelier/releases/download/v0.1.0/banquise-watch-fit-0.1.0.hwt)
+Watch Fit 2 · 336 × 480 | AOD | [HWT](https://github.com/Norulab/Huawei-Atelier/releases/download/v0.1.0/en-marge-watch-fit-2-0.1.0.hwt) | [HWT](https://github.com/Norulab/Huawei-Atelier/releases/download/v0.1.0/magnetique-watch-fit-2-0.1.0.hwt) | [HWT](https://github.com/Norulab/Huawei-Atelier/releases/download/v0.1.0/banquise-watch-fit-2-0.1.0.hwt)
+Watch Fit mini · Band 6–10 · 194 × 368 | sin pantalla siempre activa personalizada | [HWT](https://github.com/Norulab/Huawei-Atelier/releases/download/v0.1.0/en-marge-watch-fit-mini-band-0.1.0.hwt) | [HWT](https://github.com/Norulab/Huawei-Atelier/releases/download/v0.1.0/magnetique-watch-fit-mini-band-0.1.0.hwt) | [HWT](https://github.com/Norulab/Huawei-Atelier/releases/download/v0.1.0/banquise-watch-fit-mini-band-0.1.0.hwt)
+Band 8–10 · 194 × 368 | AOD | [HWT](https://github.com/Norulab/Huawei-Atelier/releases/download/v0.1.0/en-marge-band-8-10-aod-0.1.0.hwt) | [HWT](https://github.com/Norulab/Huawei-Atelier/releases/download/v0.1.0/magnetique-band-8-10-aod-0.1.0.hwt) | [HWT](https://github.com/Norulab/Huawei-Atelier/releases/download/v0.1.0/banquise-band-8-10-aod-0.1.0.hwt)
+
+En Android, si tu reloj es compatible y ya está vinculado a Gadgetbridge, abre el archivo con su instalador. Comprueba la vista previa y el nombre Norulab. Si rechaza el formato, detente.
+
+[Vistas previas y modelos](https://norulab.com/es/esferas/#atelier-huawei) · [Fondo de foto Crique Azur en Huawei Salud](https://norulab.com/es/esferas/crique-azur/#huawei-fit-gallery) · [Band](https://norulab.com/es/esferas/crique-azur/#huawei-band-gallery)
+
+## Versiones gratuitas para Garmin
+
+- [En marge](https://norulab.com/es/esferas/coleccion-garmin/en-marge/)
+- [Magnétique](https://norulab.com/garmin-watch-faces/es/magnetique/)
+- [Banquise](https://norulab.com/garmin-watch-faces/es/banquise/)
+
+[Diez ediciones de pago para Garmin](https://norulab.com/es/esferas/#atelier-garmin)
