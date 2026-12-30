@@ -29,3 +29,15 @@ Enregistre le PNG sur le téléphone. Dans Huawei Santé, ouvre ton appareil pui
 - [Banquise](https://norulab.com/garmin-watch-faces/fr/banquise/)
 
 [Dix éditions Garmin payantes](https://norulab.com/fr/cadrans/#atelier-garmin)
+
+## Huawei Watch 3, 4, 5 · OneHop
+
+[PNG 466 × 466](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) · [Huawei OneHop](https://consumer.huawei.com/be-fr/support/content/fr-fr15818773/)
+
+OneHop exige une montre NFC et un téléphone Huawei NFC. Active le NFC sur les deux appareils et sélectionne Galerie sur la montre. Ouvre la photo sur le téléphone et approche son dos du cadran.
+
+## Huawei Watch Air
+
+[PNG 408 × 480](https://norulab.com/assets/portfolio/rivage-crique-azur-watch-fit.png) · [Huawei Watch Air](https://consumer.huawei.com/en/support/content/en-us16122348/)
+
+Enregistre le PNG sur le téléphone. Dans Huawei Santé, ouvre ton appareil puis Cadrans → Plus → Les miens → Galerie. Ajoute la photo avec +, ajuste le recadrage et enregistre.
