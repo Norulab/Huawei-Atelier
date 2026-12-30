@@ -29,3 +29,15 @@ Guarda el PNG en el teléfono. En Salud de Huawei, abre tu dispositivo y ve a Es
 - [Banquise](https://norulab.com/garmin-watch-faces/es/banquise/)
 
 [Diez ediciones de pago para Garmin](https://norulab.com/es/esferas/#atelier-garmin)
+
+## Huawei Watch 3, 4, 5 · OneHop
+
+[PNG 466 × 466](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) · [Huawei OneHop](https://consumer.huawei.com/es/support/content/es-es15818773/)
+
+OneHop requiere un reloj NFC y un teléfono Huawei NFC. Activa NFC en ambos dispositivos y selecciona Galería en el reloj. Abre la foto en el teléfono y acerca su parte posterior a la esfera.
+
+## Huawei Watch Air
+
+[PNG 408 × 480](https://norulab.com/assets/portfolio/rivage-crique-azur-watch-fit.png) · [Huawei Watch Air](https://consumer.huawei.com/en/support/content/en-us16122348/)
+
+Guarda el PNG en el teléfono. En Salud de Huawei, abre tu dispositivo y ve a Esferas del reloj → Más → Mías → Galería. Añade la foto con +, ajusta el recorte y guarda.
