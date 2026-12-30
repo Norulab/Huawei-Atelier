@@ -15,6 +15,8 @@ Norulab 设计的三款免费表盘采用 24 小时制，日期按日、月顺�
 | `-watch-fit-mini-band-0.1.0.hwt` | WATCH FIT mini、华为手环 6 至 10，无自定义 AOD | 194 × 368 |
 | `-band-8-10-aod-0.1.0.hwt` | 华为手环 8 至 10，含 AOD | 194 × 368 |
 
+**Band 8–10** · [对比四款表盘的亮屏和息屏效果](band-8-10.png) · [Rivage · Crique Azur 1.0.0 HWT](https://norulab.com/assets/portfolio/rivage-crique-azur-band-8-10-aod-1.0.0.hwt)
+
 文件名前半部分对应设计。**En marge** 采用大号衬线数字和竖线。**Magnétique** 使用两排磁点。**Banquise** 将小时置于冰面上方，分钟与虎鲸位于水下。
 
 ![三款表盘在 WATCH FIT、FIT 2 和华为手环上的常规与常亮显示效果](preview.png)

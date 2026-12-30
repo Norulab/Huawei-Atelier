@@ -11,6 +11,8 @@ Watch Fit 2 · 336 × 480 | AOD | [HWT](https://github.com/Norulab/Huawei-Atelie
 Watch Fit mini · Band 6–10 · 194 × 368 | sans veille personnalisée | [HWT](https://github.com/Norulab/Huawei-Atelier/releases/download/v0.1.0/en-marge-watch-fit-mini-band-0.1.0.hwt) | [HWT](https://github.com/Norulab/Huawei-Atelier/releases/download/v0.1.0/magnetique-watch-fit-mini-band-0.1.0.hwt) | [HWT](https://github.com/Norulab/Huawei-Atelier/releases/download/v0.1.0/banquise-watch-fit-mini-band-0.1.0.hwt)
 Band 8–10 · 194 × 368 | AOD | [HWT](https://github.com/Norulab/Huawei-Atelier/releases/download/v0.1.0/en-marge-band-8-10-aod-0.1.0.hwt) | [HWT](https://github.com/Norulab/Huawei-Atelier/releases/download/v0.1.0/magnetique-band-8-10-aod-0.1.0.hwt) | [HWT](https://github.com/Norulab/Huawei-Atelier/releases/download/v0.1.0/banquise-band-8-10-aod-0.1.0.hwt)
 
+**Band 8–10** · [Comparer les quatre cadrans en mode actif et en veille](band-8-10.png) · [Rivage · Crique Azur 1.0.0 HWT](https://norulab.com/assets/portfolio/rivage-crique-azur-band-8-10-aod-1.0.0.hwt)
+
 Sur Android, si ta montre est déjà associée à Gadgetbridge et prise en charge, ouvre le fichier avec son installateur. Vérifie l’aperçu et le nom Norulab. Arrête si le format est refusé.
 
 [Aperçus et choix du modèle](https://norulab.com/fr/cadrans/#atelier-huawei)

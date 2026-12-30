@@ -19,6 +19,8 @@ Three free watch faces by Norulab. The hour and minute use a 24-hour clock. The 
 | `-watch-fit-mini-band-0.1.0.hwt` | Watch Fit mini and Band 6–10, no custom AOD | 194 × 368 |
 | `-band-8-10-aod-0.1.0.hwt` | Band 8–10 with AOD | 194 × 368 |
 
+**Band 8–10** · [Compare all four designs in active and always-on modes](band-8-10.png) · [Rivage · Crique Azur 1.0.0 HWT](https://norulab.com/assets/portfolio/rivage-crique-azur-band-8-10-aod-1.0.0.hwt)
+
 The first part of the filename selects the design. **En marge** pairs large serif numerals with a vertical rule. **Magnétique** uses two rows of magnetic dots. **Banquise** places the hours above the ice and the minutes underwater with an orca.
 
 On a supported Android device already paired using Gadgetbridge, open the matching HWT with its installer. Check the preview and Norulab author before transferring. If your installer rejects the format, stop there. These files are not for Watch Fit 3, 4 or 5 or for GT watches.
