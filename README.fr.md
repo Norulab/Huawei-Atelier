@@ -13,7 +13,14 @@ Band 8–10 · 194 × 368 | AOD | [HWT](https://github.com/Norulab/Huawei-Atelie
 
 Sur Android, si ta montre est déjà associée à Gadgetbridge et prise en charge, ouvre le fichier avec son installateur. Vérifie l’aperçu et le nom Norulab. Arrête si le format est refusé.
 
-[Aperçus et choix du modèle](https://norulab.com/fr/cadrans/#atelier-huawei) · [Fond photo Crique Azur dans Huawei Santé](https://norulab.com/fr/cadrans/crique-azur/#huawei-fit-gallery) · [Band](https://norulab.com/fr/cadrans/crique-azur/#huawei-band-gallery)
+[Aperçus et choix du modèle](https://norulab.com/fr/cadrans/#atelier-huawei)
+
+## Fond photo Crique Azur dans Huawei Santé
+
+- Watch Fit / Fit new / Fit 2 · [PNG 408 × 480](https://norulab.com/assets/portfolio/rivage-crique-azur-watch-fit.png) · [Huawei](https://norulab.com/fr/cadrans/crique-azur/#huawei-fit-gallery)
+- Watch Fit mini · Band 6–10 · [PNG 280 × 456](https://norulab.com/assets/portfolio/rivage-crique-azur-honor-watch-es.png) · [Huawei](https://norulab.com/fr/cadrans/crique-azur/#huawei-band-gallery)
+
+Enregistre le PNG sur le téléphone. Dans Huawei Santé, ouvre ton appareil puis Cadrans → Plus → Les miens → Galerie. Ajoute la photo avec +, ajuste le recadrage et enregistre.
 
 ## Versions Garmin gratuites
 
