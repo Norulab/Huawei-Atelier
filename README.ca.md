@@ -29,3 +29,15 @@ Desa el PNG al telèfon. A Huawei Health, obre el dispositiu i ves a Esferes →
 - [Banquise](https://norulab.com/ca/esferes/colleccio-garmin/banquise/)
 
 [Deu edicions de pagament per a Garmin](https://norulab.com/ca/esferes/#atelier-garmin)
+
+## Huawei Watch 3, 4, 5 · OneHop
+
+[PNG 466 × 466](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) · [Huawei OneHop](https://consumer.huawei.com/es/support/content/es-es15818773/)
+
+OneHop requereix un rellotge NFC i un telèfon Huawei NFC. Activa NFC als dos dispositius i selecciona Galeria al rellotge. Obre la foto al telèfon i acosta la part posterior a l’esfera.
+
+## Huawei Watch Air
+
+[PNG 408 × 480](https://norulab.com/assets/portfolio/rivage-crique-azur-watch-fit.png) · [Huawei Watch Air](https://consumer.huawei.com/en/support/content/en-us16122348/)
+
+Desa el PNG al telèfon. A Huawei Health, obre el dispositiu i ves a Esferes → Més → Les meves → Galeria. Afegeix la foto amb +, ajusta el retall i desa.
