@@ -13,7 +13,14 @@ Band 8–10 · 194 × 368 | AOD | [HWT](https://github.com/Norulab/Huawei-Atelie
 
 A Android, si el rellotge és compatible i ja està vinculat a Gadgetbridge, obre el fitxer amb l’instal·lador. Comprova la previsualització i el nom Norulab. Si rebutja el format, atura’t.
 
-[Previsualitzacions i models](https://norulab.com/ca/esferes/#atelier-huawei) · [Fons de foto Crique Azur a Huawei Salut](https://norulab.com/ca/esferes/crique-azur/#huawei-fit-gallery) · [Band](https://norulab.com/ca/esferes/crique-azur/#huawei-band-gallery)
+[Previsualitzacions i models](https://norulab.com/ca/esferes/#atelier-huawei)
+
+## Fons de foto Crique Azur a Huawei Salut
+
+- Watch Fit / Fit new / Fit 2 · [PNG 408 × 480](https://norulab.com/assets/portfolio/rivage-crique-azur-watch-fit.png) · [Huawei](https://norulab.com/ca/esferes/crique-azur/#huawei-fit-gallery)
+- Watch Fit mini · Band 6–10 · [PNG 280 × 456](https://norulab.com/assets/portfolio/rivage-crique-azur-honor-watch-es.png) · [Huawei](https://norulab.com/ca/esferes/crique-azur/#huawei-band-gallery)
+
+Desa el PNG al telèfon. A Huawei Health, obre el dispositiu i ves a Esferes → Més → Les meves → Galeria. Afegeix la foto amb +, ajusta el retall i desa.
 
 ## Versions gratuïtes per a Garmin
 
